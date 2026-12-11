@@ -67,7 +67,7 @@ msgstr "Agrākais uzturētājs"
 #: policykitlistener.cpp:85
 #, kde-format
 msgid "Another client is already authenticating, please try again later."
-msgstr "Šobrīd autentificējas cits lietotājs, lūdzu, uzgaidiet."
+msgstr "Cits klients jau autentificējas. Mēģiniet vēlreiz vēlāk."
 
 #: policykitlistener.cpp:92
 #, kde-format
@@ -97,7 +97,7 @@ msgstr "Mainīt lietotāju"
 #: qml/MediacenterQuickAuthDialog.qml:107 qml/QuickAuthDialog.qml:164
 #, kde-format
 msgid "Authenticating as %1"
-msgstr "Autentificēties kā %1"
+msgstr "Autentificēšanās kā %1"
 
 #: qml/MediacenterQuickAuthDialog.qml:125 qml/MobileQuickAuthDialog.qml:152
 #: qml/QuickAuthDialog.qml:185
